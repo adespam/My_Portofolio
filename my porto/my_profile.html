@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ade Setya Pambudi | MY Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Navigasi Utama">
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#tentang" class="nav-link active">Tentang Saya</a></li>
+        <li><a href="#skill" class="nav-link">Skill Dikuasai</a></li>
+        <li><a href="#sertifikat" class="nav-link">Sertifikat</a></li>
+        <li><a href="#project" class="nav-link">Project</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tentang" class="section hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <p class="hero-greeting">Halo, Saya</p>
+            <h1 class="hero-identity">
+              <span class="hero-name">Ade Setya Pambudi</span>
+              <span class="hero-role">Web Developer & Data Analyst</span>
+            </h1>
+            <p class="hero-summary">
+              Mahasiswa S1 Informatika di Universitas Teknologi Digital Indonesia yang berfokus pada pengembangan aplikasi web modern (Frontend &amp; Backend) serta pengolahan dan analisis data berbasis Python untuk menghasilkan solusi yang fungsional dan terukur.
+            </p>
+            <div class="hero-actions">
+              <a href="#project" class="btn btn-primary">Lihat Project</a>
+              <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+            </div>
+          </div>
+
+          <div class="hero-photo-wrap">
+            <div class="photo-card">
+              <img
+                id="profilePreview"
+                src="style\images\foto 1.jpeg"
+                alt="Foto Profil Ade Setya Pambudi"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="info-card">
+            <h2 class="card-subtitle">Data Diri Singkat</h2>
+            <ul class="biodata-list">
+              <li>
+                <span class="biodata-label">Nama Lengkap</span>
+                <span class="biodata-value">Ade Setya Pambudi</span>
+              </li>
+              <li>
+                <span class="biodata-label">Pendidikan</span>
+                <span class="biodata-value">S1 Informatika - Universitas Teknologi Digital Indonesia</span>
+              </li>
+              <li>
+                <span class="biodata-label">Domisili</span>
+                <span class="biodata-value">Banguntapan, Bantul, Daerah Istimewa Yogyakarta</span>
+              </li>
+              <li>
+                <span class="biodata-label">Email</span>
+                <span class="biodata-value">adeflas86@gmail.com</span>
+              </li>
+              <li>
+                <span class="biodata-label">Telepon / WA</span>
+                <span class="biodata-value">+62 813-9115-2833</span>
+              </li>
+              <li>
+                <span class="biodata-label">Status</span>
+                <a class="biodata-value status-badge" href="#kontak">Terbuka untuk Kolaborasi & Magang</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <h2 class="card-subtitle">Pengalaman & Riwayat Pendidikan</h2>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-year">2025 - 2026</span>
+                <h3>Member - UKM Informatika dan Komputer UTDI</h3>
+                <p>Berkolaborasi dalam pengembangan proyek IT, membantu penyelenggaraan kegiatan Organisasi, serta melatih kerja sama dengan tim.</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">2024 - 2028</span>
+                <h3>S1 Informatika - Universitas Teknologi Digital Indonesia</h3>
+                <p>Mempelajari rekayasa perangkat lunak, pemrograman web, basis data, dan analisis data.</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">Juli - Desember 2023</span>
+                <h3>Intern - PT. Garuda Metalindo</h3>
+                <p>Terlibat dalam praktik kerja standar industri dan mendukung tugas teknis tim di bawah supervisi engineer senior.</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">2021 - 2024</span>
+                <h3>SMK Negeri 1 Puring</h3>
+                <p>Lulusan kompetensi keahlian Teknik Kendaraan Ringan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Kompetensi</span>
+          <h2 class="section-title">Skill Dikuasai</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <h3>Frontend Development</h3>
+            <p>Membangun struktur halaman web semantik, tata letak responsif di berbagai ukuran layar, dan antarmuka pengguna yang bersih.</p>
+            <div class="skill-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">02</span>
+            <h3>Backend Development</h3>
+            <p>Mengembangkan logika dasar pemrograman, pengelolaan sesi dan cookie pengguna, serta integrasi basis data.</p>
+            <div class="skill-tags">
+              <span>JavaScript</span>
+              <span>PHP</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <h3>Analisis Data</h3>
+            <p>Melakukan pembersihan dataset, eksplorasi statistik, visualisasi pola data, serta pemodelan klasifikasi dan regresi.</p>
+            <div class="skill-tags">
+              <span>Python</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">04</span>
+            <h3>Soft Skill</h3>
+            <p>Mampu melakukan kerja sama dengan tim, dapat menyampaikan pendapat dengan informatif, dan dapat mengatur prioritas pengerjaan project</p>
+            <div class="skill-tags">
+              <span>Collaboration</span>
+              <span>Public Speaking</span>
+              <span>Time Management</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sertifikat" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Pencapaian</span>
+          <h2 class="section-title">Sertifikat</h2>
+          <p class="section-desc">Klik kartu sertifikat untuk melihat pratinjau dan rincian pencapaian.</p>
+        </div>
+
+        <div class="cert-grid">
+          <article
+            class="cert-card"
+            data-title="Internship Certification"
+            data-issuer="PT. Garuda Metalindo"
+            data-year="2023"
+            data-desc="Sertifikat penyelesaian program praktik kerja industri selama 6 bulan dengan kontribusi pada operasional teknis dan kedisiplinan standar industri."
+          >
+            <div class="cert-thumb">
+              <img
+                src="style/images/Salinan Sertifikat Panitia RAT UKM IK 2026 Atas Nama Ade Setya Pambudi.png"
+                alt="Sertifikat Programming Fundamentals"
+              >
+            </div>
+            <div class="cert-body">
+              <span class="cert-meta">PT. Garuda Metalindo • 2023</span>
+              <h3>Internship Certification</h3>
+              <p>Penyelesaian program magang industri selama 6 bulan dengan evaluasi kinerja teknis dan kolaborasi tim.</p>
+            </div>
+          </article>
+
+          <article
+            class="cert-card"
+            data-title="Programming Fundamentals"
+            data-issuer="Digital Technology University of Indonesia"
+            data-year="2024"
+            data-desc="Sertifikat kompetensi dasar pemrograman terstruktur, logika algoritma, struktur data, dan pemecahan masalah komputasi."
+          >
+            <div class="cert-thumb">
+              <img
+                src="style/images/Salinan Sertifikat Panitia RAT UKM IK 2026 Atas Nama Ade Setya Pambudi.png"
+                alt="Sertifikat Programming Fundamentals"
+              >
+            </div>
+            <div class="cert-body">
+              <span class="cert-meta">Digital Technology University • 2024</span>
+              <h3>Programming Fundamentals</h3>
+              <p>Penguasaan fundamental algoritma, logika pemrograman, dan implementasi struktur kode yang efisien.</p>
+            </div>
+          </article>
+
+          <article
+            class="cert-card"
+            data-title="Web Development Basics"
+            data-issuer="Online Learning Platform"
+            data-year="2024"
+            data-desc="Sertifikat pelatihan pembuatan halaman web interaktif menggunakan HTML, CSS, dan dasar pemrograman JavaScript."
+          >
+            <div class="cert-thumb">
+              <img
+                src="style/images/Salinan Sertifikat Panitia RAT UKM IK 2026 Atas Nama Ade Setya Pambudi.png"
+                alt="Sertifikat Web Development Basics"
+              >
+            </div>
+            <div class="cert-body">
+              <span class="cert-meta">Online Learning Platform • 2024</span>
+              <h3>Web Development Basics</h3>
+              <p>Perancangan tata letak antarmuka web responsif menggunakan standar HTML, CSS, dan skrip interaktif.</p>
+            </div>
+          </article>
+
+          <article
+            class="cert-card"
+            data-title="Team Collaboration"
+            data-issuer="UKM Computer and Informatic"
+            data-year="2025"
+            data-desc="Sertifikat partisipasi aktif dan kontribusi kolaborasi tim dalam pengelolaan proyek dan kegiatan organisasi mahasiswa informatika."
+          >
+            <div class="cert-thumb">
+              <img
+                src="style/images/Salinan Sertifikat Panitia RAT UKM IK 2026 Atas Nama Ade Setya Pambudi.png"
+                alt="Sertifikat Team Collaboration"
+              >
+            </div>
+            <div class="cert-body">
+              <span class="cert-meta">UKM Computer and Informatic • 2025</span>
+              <h3>Team Collaboration</h3>
+              <p>Kontribusi aktif dalam proyek kolaboratif dan penyelenggaraan acara komunitas teknologi informasi.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Karya &amp; Kode</span>
+          <h2 class="section-title">Daftar Project</h2>
+          <p class="section-desc">Kumpulan proyek pengembangan web dan analisis data beserta tautan repositori GitHub.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter Kategori Project">
+          <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+          <button type="button" class="filter-btn" data-filter="frontend">Frontend</button>
+          <button type="button" class="filter-btn" data-filter="backend">Backend</button>
+          <button type="button" class="filter-btn" data-filter="data">Analisis Data</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="backend">
+            <div class="project-top">
+              <span class="project-category">Backend &amp; Fullstack Web</span>
+              <h3>Aplikasi Katalog &amp; Pencatatan Inventaris</h3>
+              <p>Aplikasi pengelolaan stok barang, pencarian cepat, transaksi masuk & keluar, serta autentikasi sesi pengguna berbasis PHP dan MySQL secara dinamis dengan validasi formulir sisi klien dan pemrosesan server.</p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-stack">
+                <span>PHP</span>
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <a href="https://github.com/rigelia1911/Basic_Store_Inventory_Management_System" target="_blank" rel="noopener noreferrer" class="github-link">
+                GitHub Repository &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="data">
+            <div class="project-top">
+              <span class="project-category">Analisis Data &amp; Machine Learning</span>
+              <h3>Analisis Klasifikasi &amp; Prediksi Data</h3>
+              <p>Eksplorasi dataset, pembersihan data, visualisasi distribusi, dan evaluasi model klasifikasi serta regresi menggunakan Python.</p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-stack">
+                <span>Python</span>
+                <span>Data Analysis</span>
+              </div>
+              <a href="https://github.com/desetyy/analisis-klasifikasi-prediksi-data" target="_blank" rel="noopener noreferrer" class="github-link">
+                GitHub Repository &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="frontend">
+            <div class="project-top">
+              <span class="project-category">Frontend Web</span>
+              <h3>Website Portofolio Pribadi Responsif</h3>
+              <p>Antarmuka profil dan etalase karya pribadi yang ringan, responsif, dan terstruktur dengan pemisahan aset HTML, CSS, dan JavaScript.</p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a href="https://github.com/desetyy/portofolio-pribadi" target="_blank" rel="noopener noreferrer" class="github-link">
+                GitHub Repository &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="backend">
+            <div class="project-top">
+              <span class="project-category">Web Application</span>
+              <h3>Sistem Pencatatan Keuangan Kost</h3>
+              <p>Aplikasi web untuk memanage dan memonitoring pembayaran penyewa kost dengan tampilan statis</p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a href="https://github.com/adespam/Capstone_Project_IBM_BOB" target="_blank" rel="noopener noreferrer" class="github-link">
+                GitHub Repository &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Terhubung</span>
+          <h2 class="section-title">Kontak Saya</h2>
+          <p class="section-desc">Hubungi saya untuk diskusi proyek pengembangan web, analisis data, maupun peluang kolaborasi.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="mailto:adeflas86@gmail.com" class="contact-value">adeflas86@gmail.com</a>
+              <button type="button" class="copy-btn" id="copyEmailBtn" data-email="adeflas86@gmail.com">Salin Email</button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">WhatsApp</span>
+              <a href="https://wa.me/6281391152833" target="_blank" rel="noopener noreferrer" class="contact-value">+62 813-9115-2833</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/ade-setya-pambudi-a7239b334/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/ade-setya-pambudi</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Instagram</span>
+              <a href="https://www.instagram.com/de_setyy" target="_blank" rel="noopener noreferrer" class="contact-value">@de_setyy</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <h3>Kirim Pesan Langsung</h3>
+            <div class="form-group">
+              <label for="senderName">Nama Anda</label>
+              <input type="text" id="senderName" name="senderName" placeholder="Masukkan nama lengkap" required>
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Anda</label>
+              <input type="email" id="senderEmail" name="senderEmail" placeholder="nama@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" name="senderMessage" rows="4" placeholder="Tuliskan kebutuhan atau pesan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ade Setya Pambudi.</p>
+  </footer>
+
+  <div class="modal" id="certModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup pratinjau">&times;</button>
+      <div class="modal-visual" id="modalVisual"></div>
+      <span class="modal-meta" id="modalMeta"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
