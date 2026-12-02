@@ -1009,7 +1009,7 @@ ul {
   }
 
   .photo-card {
-    max-width: 220px;
+    max-width: 210px;
   }
 
   .about-grid,
@@ -1071,6 +1071,46 @@ ul {
 
   .footer {
     padding-inline: 1rem;
+  }
+
+  /* Urutan hero khusus handphone: judul, foto, keterangan */
+  .hero-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-text {
+    display: contents;
+  }
+
+  .hero-greeting,
+  .hero-identity {
+    text-align: center;
+  }
+
+  .hero-greeting {
+    order: 1;
+  }
+
+  .hero-identity {
+    order: 2;
+  }
+
+  .hero-photo-wrap {
+    order: 3;
+    justify-content: center;
+    margin: 0 0 1.35rem;
+  }
+
+  .hero-summary {
+    order: 4;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .hero-actions {
+    order: 5;
   }
 }
 
