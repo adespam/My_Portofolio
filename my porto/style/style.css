@@ -832,3 +832,286 @@ ul {
     transform: scale(1);
   }
 }
+
+/* Responsif: laptop dan tablet */
+@media (max-width: 1024px) {
+  .container,
+  .nav-container {
+    max-width: 960px;
+  }
+
+  .hero-grid {
+    gap: 2rem;
+  }
+
+  .hero-name {
+    font-size: 2.35rem;
+  }
+
+  .skills-grid,
+  .cert-grid,
+  .project-grid {
+    gap: 1.25rem;
+  }
+
+  .contact-layout {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+}
+
+/* Responsif: tablet */
+@media (max-width: 768px) {
+  .container {
+    padding-inline: 1.25rem;
+  }
+
+  .nav-container {
+    position: relative;
+    min-height: 64px;
+    justify-content: flex-end;
+    padding-inline: 1.25rem;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: calc(100% + 1px);
+    left: 1.25rem;
+    right: 1.25rem;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.65rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-white);
+    box-shadow: var(--shadow-md);
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-menu li {
+    width: 100%;
+  }
+
+  .nav-link {
+    display: block;
+    width: 100%;
+    padding: 0.85rem 1rem;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .section {
+    padding: 4.25rem 0;
+    scroll-margin-top: 64px;
+  }
+
+  .hero-section {
+    padding-top: 3.25rem;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-grid {
+    gap: 2.25rem;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-summary {
+    margin-inline: auto;
+  }
+
+  .hero-actions,
+  .hero-photo-wrap {
+    justify-content: center;
+  }
+
+  .hero-photo-wrap {
+    justify-self: center;
+  }
+
+  .photo-card {
+    max-width: 260px;
+  }
+
+  .skills-grid,
+  .cert-grid,
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Responsif: handphone */
+@media (max-width: 560px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .nav-container {
+    padding-inline: 1rem;
+  }
+
+  .nav-menu {
+    left: 1rem;
+    right: 1rem;
+  }
+
+  .section {
+    padding: 3.25rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.65rem;
+  }
+
+  .hero-name {
+    font-size: 1.85rem;
+  }
+
+  .hero-role {
+    font-size: 1.05rem;
+  }
+
+  .hero-summary {
+    font-size: 0.95rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .photo-card {
+    max-width: 220px;
+  }
+
+  .about-grid,
+  .skills-grid,
+  .cert-grid,
+  .project-grid,
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card,
+  .skill-card,
+  .project-card,
+  .contact-form {
+    padding: 1.35rem;
+  }
+
+  .cert-thumb {
+    height: auto;
+    max-height: 210px;
+  }
+
+  .filter-bar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-btn {
+    width: 100%;
+    padding-inline: 0.7rem;
+  }
+
+  .project-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .contact-layout {
+    gap: 1.25rem;
+  }
+
+  .contact-item {
+    padding: 1.1rem;
+  }
+
+  .modal {
+    padding: 0.75rem;
+  }
+
+  .modal-dialog {
+    max-height: calc(100dvh - 1.5rem);
+    overflow-y: auto;
+    padding: 1.25rem;
+  }
+
+  .modal-visual img {
+    max-height: 52dvh;
+  }
+
+  .footer {
+    padding-inline: 1rem;
+  }
+}
+
+.modal-meta {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--primary-accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.modal-dialog h3 {
+  margin-bottom: 0.45rem;
+  color: var(--primary-dark);
+  font-size: 1.15rem;
+}
+
+.modal-dialog p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.25rem;
+  z-index: 300;
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  padding: 0.8rem 1.1rem;
+  border-radius: 10px;
+  background: var(--primary-dark);
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 1.25rem);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
